@@ -1,6 +1,6 @@
-name="Anirudh"
-age=25.5
-gender='Male'
+name="prameela"
+age=18.5
+gender='female'
 is_student=True
 
 print(type(name))
